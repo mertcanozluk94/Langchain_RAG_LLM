@@ -1,4 +1,4 @@
-# LangChain & LangGraph Projects
+t# LangChain & LangGraph Projects
 
 A collection of 6 small projects exploring LangChain and LangGraph — from a one-line OpenAI call to a self-correcting RAG pipeline. Each project lives in its own folder with its own `requirements.txt` and `.env` file.
 
